@@ -1,0 +1,687 @@
+[
+  {
+    "id": 1,
+    "arabicName": "الفاتحة",
+    "type": "مکی",
+    "verses": 7
+  },
+  {
+    "id": 2,
+    "arabicName": "البقرة",
+    "type": "مدنی",
+    "verses": 286
+  },
+  {
+    "id": 3,
+    "arabicName": "آل عمران",
+    "type": "مدنی",
+    "verses": 200
+  },
+  {
+    "id": 4,
+    "arabicName": "النساء",
+    "type": "مدنی",
+    "verses": 176
+  },
+  {
+    "id": 5,
+    "arabicName": "المائدة",
+    "type": "مدنی",
+    "verses": 120
+  },
+  {
+    "id": 6,
+    "arabicName": "الأنعام",
+    "type": "مکی",
+    "verses": 165
+  },
+  {
+    "id": 7,
+    "arabicName": "الأعراف",
+    "type": "مکی",
+    "verses": 206
+  },
+  {
+    "id": 8,
+    "arabicName": "الأنفال",
+    "type": "مدنی",
+    "verses": 75
+  },
+  {
+    "id": 9,
+    "arabicName": "التوبة",
+    "type": "مدنی",
+    "verses": 129
+  },
+  {
+    "id": 10,
+    "arabicName": "يونس",
+    "type": "مکی",
+    "verses": 109
+  },
+  {
+    "id": 11,
+    "arabicName": "هود",
+    "type": "مکی",
+    "verses": 123
+  },
+  {
+    "id": 12,
+    "arabicName": "يوسف",
+    "type": "مکی",
+    "verses": 111
+  },
+  {
+    "id": 13,
+    "arabicName": "الرعد",
+    "type": "مدنی",
+    "verses": 43
+  },
+  {
+    "id": 14,
+    "arabicName": "إبراهيم",
+    "type": "مکی",
+    "verses": 52
+  },
+  {
+    "id": 15,
+    "arabicName": "الحجر",
+    "type": "مکی",
+    "verses": 99
+  },
+  {
+    "id": 16,
+    "arabicName": "النحل",
+    "type": "مکی",
+    "verses": 128
+  },
+  {
+    "id": 17,
+    "arabicName": "الإسراء",
+    "type": "مکی",
+    "verses": 111
+  },
+  {
+    "id": 18,
+    "arabicName": "الكهف",
+    "type": "مکی",
+    "verses": 110
+  },
+  {
+    "id": 19,
+    "arabicName": "مريم",
+    "type": "مکی",
+    "verses": 98
+  },
+  {
+    "id": 20,
+    "arabicName": "طه",
+    "type": "مکی",
+    "verses": 135
+  },
+  {
+    "id": 21,
+    "arabicName": "الأنبياء",
+    "type": "مکی",
+    "verses": 112
+  },
+  {
+    "id": 22,
+    "arabicName": "الحج",
+    "type": "مدنی",
+    "verses": 78
+  },
+  {
+    "id": 23,
+    "arabicName": "المؤمنون",
+    "type": "مکی",
+    "verses": 118
+  },
+  {
+    "id": 24,
+    "arabicName": "النور",
+    "type": "مدنی",
+    "verses": 64
+  },
+  {
+    "id": 25,
+    "arabicName": "الفرقان",
+    "type": "مکی",
+    "verses": 77
+  },
+  {
+    "id": 26,
+    "arabicName": "الشعراء",
+    "type": "مکی",
+    "verses": 227
+  },
+  {
+    "id": 27,
+    "arabicName": "النمل",
+    "type": "مکی",
+    "verses": 93
+  },
+  {
+    "id": 28,
+    "arabicName": "القصص",
+    "type": "مکی",
+    "verses": 88
+  },
+  {
+    "id": 29,
+    "arabicName": "العنكبوت",
+    "type": "مکی",
+    "verses": 69
+  },
+  {
+    "id": 30,
+    "arabicName": "الروم",
+    "type": "مکی",
+    "verses": 60
+  }
+,
+{
+  "id": 31,
+  "arabicName": "لقمان",
+  "type": "مکی",
+  "verses": 34
+},
+{
+  "id": 32,
+  "arabicName": "السجدة",
+  "type": "مکی",
+  "verses": 30
+},
+{
+  "id": 33,
+  "arabicName": "الأحزاب",
+  "type": "مدنی",
+  "verses": 73
+},
+{
+  "id": 34,
+  "arabicName": "سبأ",
+  "type": "مکی",
+  "verses": 54
+},
+{
+  "id": 35,
+  "arabicName": "فاطر",
+  "type": "مکی",
+  "verses": 45
+},
+{
+  "id": 36,
+  "arabicName": "يس",
+  "type": "مکی",
+  "verses": 83
+},
+{
+  "id": 37,
+  "arabicName": "الصافات",
+  "type": "مکی",
+  "verses": 182
+},
+{
+  "id": 38,
+  "arabicName": "ص",
+  "type": "مکی",
+  "verses": 88
+},
+{
+  "id": 39,
+  "arabicName": "الزمر",
+  "type": "مکی",
+  "verses": 75
+},
+{
+  "id": 40,
+  "arabicName": "غافر",
+  "type": "مکی",
+  "verses": 85
+},
+{
+  "id": 41,
+  "arabicName": "فصلت",
+  "type": "مکی",
+  "verses": 54
+},
+{
+  "id": 42,
+  "arabicName": "الشورى",
+  "type": "مکی",
+  "verses": 53
+},
+{
+  "id": 43,
+  "arabicName": "الزخرف",
+  "type": "مکی",
+  "verses": 89
+},
+{
+  "id": 44,
+  "arabicName": "الدخان",
+  "type": "مکی",
+  "verses": 59
+},
+{
+  "id": 45,
+  "arabicName": "الجاثية",
+  "type": "مکی",
+  "verses": 37
+},
+{
+  "id": 46,
+  "arabicName": "الأحقاف",
+  "type": "مکی",
+  "verses": 35
+},
+{
+  "id": 47,
+  "arabicName": "محمد",
+  "type": "مدنی",
+  "verses": 38
+},
+{
+  "id": 48,
+  "arabicName": "الفتح",
+  "type": "مدنی",
+  "verses": 29
+},
+{
+  "id": 49,
+  "arabicName": "الحجرات",
+  "type": "مدنی",
+  "verses": 18
+},
+{
+  "id": 50,
+  "arabicName": "ق",
+  "type": "مکی",
+  "verses": 45
+},
+{
+  "id": 51,
+  "arabicName": "الذاريات",
+  "type": "مکی",
+  "verses": 60
+},
+{
+  "id": 52,
+  "arabicName": "الطور",
+  "type": "مکی",
+  "verses": 49
+},
+{
+  "id": 53,
+  "arabicName": "النجم",
+  "type": "مکی",
+  "verses": 62
+},
+{
+  "id": 54,
+  "arabicName": "القمر",
+  "type": "مکی",
+  "verses": 55
+},
+{
+  "id": 55,
+  "arabicName": "الرحمن",
+  "type": "مدنی",
+  "verses": 78
+},
+{
+  "id": 56,
+  "arabicName": "الواقعة",
+  "type": "مکی",
+  "verses": 96
+},
+{
+  "id": 57,
+  "arabicName": "الحديد",
+  "type": "مدنی",
+  "verses": 29
+},
+{
+  "id": 58,
+  "arabicName": "المجادلة",
+  "type": "مدنی",
+  "verses": 22
+},
+{
+  "id": 59,
+  "arabicName": "الحشر",
+  "type": "مدنی",
+  "verses": 24
+},
+{
+  "id": 60,
+  "arabicName": "الممتحنة",
+  "type": "مدنی",
+  "verses": 13
+},
+{
+  "id": 61,
+  "arabicName": "الصف",
+  "type": "مدنی",
+  "verses": 14
+},
+{
+  "id": 62,
+  "arabicName": "الجمعة",
+  "type": "مدنی",
+  "verses": 11
+},
+{
+  "id": 63,
+  "arabicName": "المنافقون",
+  "type": "مدنی",
+  "verses": 11
+},
+{
+  "id": 64,
+  "arabicName": "التغابن",
+  "type": "مدنی",
+  "verses": 18
+},
+{
+  "id": 65,
+  "arabicName": "الطلاق",
+  "type": "مدنی",
+  "verses": 12
+},
+{
+  "id": 66,
+  "arabicName": "التحريم",
+  "type": "مدنی",
+  "verses": 12
+},
+{
+  "id": 67,
+  "arabicName": "الملك",
+  "type": "مکی",
+  "verses": 30
+},
+{
+  "id": 68,
+  "arabicName": "القلم",
+  "type": "مکی",
+  "verses": 52
+},
+{
+  "id": 69,
+  "arabicName": "الحاقة",
+  "type": "مکی",
+  "verses": 52
+},
+{
+  "id": 70,
+  "arabicName": "المعارج",
+  "type": "مکی",
+  "verses": 44
+},
+{
+  "id": 71,
+  "arabicName": "نوح",
+  "type": "مکی",
+  "verses": 28
+},
+{
+  "id": 72,
+  "arabicName": "الجن",
+  "type": "مکی",
+  "verses": 28
+},
+{
+  "id": 73,
+  "arabicName": "المزمل",
+  "type": "مکی",
+  "verses": 20
+},
+{
+  "id": 74,
+  "arabicName": "المدثر",
+  "type": "مکی",
+  "verses": 56
+},
+{
+  "id": 75,
+  "arabicName": "القيامة",
+  "type": "مکی",
+  "verses": 40
+},
+{
+  "id": 76,
+  "arabicName": "الإنسان",
+  "type": "مدنی",
+  "verses": 31
+},
+{
+  "id": 77,
+  "arabicName": "المرسلات",
+  "type": "مکی",
+  "verses": 50
+},
+{
+  "id": 78,
+  "arabicName": "النبأ",
+  "type": "مکی",
+  "verses": 40
+},
+{
+  "id": 79,
+  "arabicName": "النازعات",
+  "type": "مکی",
+  "verses": 46
+},
+{
+  "id": 80,
+  "arabicName": "عبس",
+  "type": "مکی",
+  "verses": 42
+},
+{
+  "id": 81,
+  "arabicName": "التكوير",
+  "type": "مکی",
+  "verses": 29
+},
+{
+  "id": 82,
+  "arabicName": "الإنفطار",
+  "type": "مکی",
+  "verses": 19
+},
+{
+  "id": 83,
+  "arabicName": "المطففين",
+  "type": "مکی",
+  "verses": 36
+},
+{
+  "id": 84,
+  "arabicName": "الإنشقاق",
+  "type": "مکی",
+  "verses": 25
+},
+{
+  "id": 85,
+  "arabicName": "البروج",
+  "type": "مکی",
+  "verses": 22
+},
+{
+  "id": 86,
+  "arabicName": "الطارق",
+  "type": "مکی",
+  "verses": 17
+},
+{
+  "id": 87,
+  "arabicName": "الأعلى",
+  "type": "مکی",
+  "verses": 19
+},
+{
+  "id": 88,
+  "arabicName": "الغاشية",
+  "type": "مکی",
+  "verses": 26
+},
+{
+  "id": 89,
+  "arabicName": "الفجر",
+  "type": "مکی",
+  "verses": 30
+},
+{
+  "id": 90,
+  "arabicName": "البلد",
+  "type": "مکی",
+  "verses": 20
+},
+{
+  "id": 91,
+  "arabicName": "الشمس",
+  "type": "مکی",
+  "verses": 15
+},
+{
+  "id": 92,
+  "arabicName": "الليل",
+  "type": "مکی",
+  "verses": 21
+},
+{
+  "id": 93,
+  "arabicName": "الضحى",
+  "type": "مکی",
+  "verses": 11
+},
+{
+  "id": 94,
+  "arabicName": "الشرح",
+  "type": "مکی",
+  "verses": 8
+},
+{
+  "id": 95,
+  "arabicName": "التين",
+  "type": "مکی",
+  "verses": 8
+},
+{
+  "id": 96,
+  "arabicName": "العلق",
+  "type": "مکی",
+  "verses": 19
+},
+{
+  "id": 97,
+  "arabicName": "القدر",
+  "type": "مکی",
+  "verses": 5
+},
+{
+  "id": 98,
+  "arabicName": "البينة",
+  "type": "مدنی",
+  "verses": 8
+},
+{
+  "id": 99,
+  "arabicName": "الزلزلة",
+  "type": "مدنی",
+  "verses": 8
+},
+{
+  "id": 100,
+  "arabicName": "العاديات",
+  "type": "مکی",
+  "verses": 11
+},
+{
+  "id": 101,
+  "arabicName": "القارعة",
+  "type": "مکی",
+  "verses": 11
+},
+{
+  "id": 102,
+  "arabicName": "التكاثر",
+  "type": "مکی",
+  "verses": 8
+},
+{
+  "id": 103,
+  "arabicName": "العصر",
+  "type": "مکی",
+  "verses": 3
+},
+{
+  "id": 104,
+  "arabicName": "الهمزة",
+  "type": "مکی",
+  "verses": 9
+},
+{
+  "id": 105,
+  "arabicName": "الفيل",
+  "type": "مکی",
+  "verses": 5
+},
+{
+  "id": 106,
+  "arabicName": "قريش",
+  "type": "مکی",
+  "verses": 4
+},
+{
+  "id": 107,
+  "arabicName": "الماعون",
+  "type": "مکی",
+  "verses": 7
+},
+{
+  "id": 108,
+  "arabicName": "الكوثر",
+  "type": "مکی",
+  "verses": 3
+},
+{
+  "id": 109,
+  "arabicName": "الكافرون",
+  "type": "مکی",
+  "verses": 6
+},
+{
+  "id": 110,
+  "arabicName": "النصر",
+  "type": "مدنی",
+  "verses": 3
+},
+{
+  "id": 111,
+  "arabicName": "المسد",
+  "type": "مکی",
+  "verses": 5
+},
+{
+  "id": 112,
+  "arabicName": "الإخلاص",
+  "type": "مکی",
+  "verses": 4
+},
+{
+  "id": 113,
+  "arabicName": "الفلق",
+  "type": "مکی",
+  "verses": 5
+},
+{
+  "id": 114,
+  "arabicName": "الناس",
+  "type": "مکی",
+  "verses": 6
+}
+]
